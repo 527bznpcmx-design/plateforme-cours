@@ -1,0 +1,17 @@
+.admin-container {
+  padding:40px; font-family:"Poppins", sans-serif;
+  background: linear-gradient(270deg, #fbc2eb, #a18cd1, #f78fb3);
+  background-size: 600% 600%;
+  animation: gradientAnimation 15s ease infinite;
+  min-height:100vh;
+}
+@keyframes gradientAnimation {
+  0% { background-position:0% 50%; }
+  50% { background-position:100% 50%; }
+  100% { background-position:0% 50%; }
+}
+.admin-container h1 { color:white; margin-bottom:30px; }
+.admin-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.card { background:white; padding:25px; border-radius:15px; box-shadow:0 10px 25px rgba(196,69,105,0.2); cursor:pointer; transition:0.3s; }
+.card h3 { color:#c44569; margin-bottom:10px; }
+.card p { color:#555; }

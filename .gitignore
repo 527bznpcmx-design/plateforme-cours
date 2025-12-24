@@ -1,0 +1,12 @@
+# Node
+node_modules/
+
+# Laravel
+vendor/
+.env
+.env.example
+
+# Logs
+npm-debug.log*
+
+

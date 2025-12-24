@@ -1,0 +1,7 @@
+.mycourses-container { padding:100px 50px 50px 50px; font-family:"Poppins", sans-serif; }
+.mycourses-container h2 { color:#c44569; margin-bottom:30px; }
+.courses-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.course-card { background:white; border-radius:15px; padding:20px; box-shadow:0 10px 25px rgba(196,69,105,0.2); text-align:center; cursor:pointer; }
+.course-card img { width:100%; border-radius:10px; margin-bottom:15px; }
+.course-card h3 { color:#c44569; margin-bottom:10px; }
+.course-card p { color:#555; }
